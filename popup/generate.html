@@ -6,10 +6,44 @@
 </head>
 
 <body>
-  <div class="container">
-    <input type="text" id="description-input" class="text-input" placeholder="Description" />
-    <button id="generate-button" class="generate-button">Generate</button>
-  </div>
+  <div class="airmail-stripe"></div>
+
+  <main class="container">
+    <header class="header">
+      <h1>Masked Email</h1>
+      <p class="tagline">Fastmail alias generator</p>
+    </header>
+
+    <section id="setup" class="setup" hidden>
+      <p>No Fastmail API token configured yet.</p>
+      <button id="open-settings" class="settings-button">Open settings</button>
+    </section>
+
+    <section id="generate-section" class="generate-row">
+      <input type="text" id="description-input" class="text-input"
+             placeholder="Description (e.g. news site)" autocomplete="off">
+      <button id="generate-button" class="generate-button">
+        <span class="btn-label">Generate</span>
+        <span class="spinner" hidden></span>
+      </button>
+    </section>
+
+    <div id="result" class="result" hidden></div>
+
+    <section id="list-section" class="list-section">
+      <div class="list-header">
+        <h2>Your masked emails</h2>
+        <span id="list-count" class="list-count" hidden></span>
+        <a class="manage-link" href="https://app.fastmail.com/settings/masked"
+           target="_blank" rel="noopener">Manage ↗</a>
+      </div>
+      <input type="search" id="search-input" class="text-input search-input"
+             placeholder="Filter by description or address" autocomplete="off" hidden>
+      <div id="email-list" class="email-list">
+        <div class="list-status"><span class="spinner spinner-dark"></span> Loading…</div>
+      </div>
+    </section>
+  </main>
 
   <script src="generate.js"></script>
 </body>

@@ -1,17 +1,98 @@
 body {
-  font-family: "Open Sans Light", sans-serif;
-  font-size: 0.9em;
-  font-weight: 300;
+  margin: 0;
+  padding: 16px;
+  background: #f7f3ea;
+  color: #23252e;
+  font-family: "Avenir Next", "Seravek", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
 }
 
-.title {
-  font-size: 1.2em;
-  margin-top: 0.5em;
-  margin-bottom: 0.5em;
+h1 {
+  margin: 0 0 6px;
+  font-family: "Iowan Old Style", "Palatino", "Palatino Linotype", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.hint {
+  margin: 0 0 12px;
+  color: #6d6a60;
+}
+
+.hint a {
+  color: #29489c;
+}
+
+.token-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.field-hint {
+  margin-top: 6px;
+  font-size: 11px;
+}
+
+.field-hint code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Consolas", monospace;
+  font-size: 10px;
+}
+
+.toggle-button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #e3ddcd;
+  border-radius: 6px;
+  background: none;
+  color: #6d6a60;
+  cursor: pointer;
+}
+
+.toggle-button:hover {
+  color: #29489c;
+  border-color: #29489c;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #6d6a60;
 }
 
 input {
-  margin: 0.5em;
-  width: 200px;
-  height: 2.5em;
+  width: 320px;
+  max-width: 100%;
+  font: inherit;
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Consolas", monospace;
+  color: #23252e;
+  background: #fffdf8;
+  border: 1px solid #e3ddcd;
+  border-radius: 8px;
+  padding: 8px 10px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #29489c;
+  box-shadow: 0 0 0 3px rgba(41, 72, 156, 0.15);
+}
+
+.saved {
+  margin-left: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #2e7d4f;
 }

@@ -8,9 +8,28 @@
 
   <body>
     <section class="credentials">
-      <div class="title" >Provide a Fastmail API token that possesses masked email permissions here</div>
+      <h1>Masked Email settings</h1>
+      <p class="hint">
+        Provide a Fastmail API token that has the <strong>Masked Email</strong> scope.
+        You can create one on
+        <a href="https://app.fastmail.com/settings/security/tokens"
+           target="_blank" rel="noopener">Fastmail's API tokens page</a>.
+      </p>
 
-      <label>Token: <input id="token" type="text"/></label>
+      <label for="token">API token</label>
+      <div class="token-row">
+        <input id="token" type="password" autocomplete="off" placeholder="fmu1-…"/>
+        <button id="toggle-token" class="toggle-button" type="button" title="Show token"></button>
+        <span id="saved" class="saved" hidden>Saved</span>
+      </div>
+
+      <label for="api-host">API host (optional)</label>
+      <input id="api-host" type="text" autocomplete="off" placeholder="api.fastmail.com"/>
+      <p class="hint field-hint">
+        Leave empty for the default. If generating is slow, Fastmail may be
+        routing you to a distant datacenter — try
+        <code>ams.api.fastmail.com</code> (Europe).
+      </p>
     </section>
 
     <script src="options.js"></script>
